@@ -37,6 +37,6 @@
   
   <p>⭐ Don't forget to star my repositories if you find them useful! ⭐</p>
   
-  <img src="https://komarev.com/ghpvc/?username=vaibhav9526&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=yashrajsahu53&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
   
 </div>
