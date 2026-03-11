@@ -2,9 +2,9 @@
   
   <h1><em>YASHRAJ SAHU</em></h1>
   
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&random=false&width=600&height=70&lines=FrontEnd+Developer;Learning+New+SKills)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&random=false&width=600&height=70&lines=Developer;Learning+DSA)](https://git.io/typing-svg)
   
-  <img src="https://github-profile-trophy.vercel.app/?username=yashrajsahu53&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
+
 
 </div>
 
